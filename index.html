@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="drop-down">
+      <nav class="navbar">
+        <div class="logo">Tobias Portfolio</div>
+        <div id="opgaver"><a href="opgaver.html">Opgaver</a></div>
+        <ul class="nav-links">
+          <li><a href="#about">Om</a></li>
+          <li><a href="#projects">Projekter</a></li>
+          <li><a href="#contact">Niels Brock</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div id="weather-container">
+      <div id="weather-text">Vejret i København:</div>
+    </div>
+    <section id="about" class="about-section fade-in">
+      <img
+        id="aboutMeImg"
+        src="https://placehold.co/300x300"
+        alt="Profile Picture"
+        class="profile-pic images"
+      />
+      <div>
+        <h1>Om mig</h1>
+        <p id="about-me-text">
+          Jeg går i 2.P på UX Design på Niels Brock Nørre Voldgade. Jeg kan godt lide at arbejde med design og finde løsninger, der fungerer for brugeren. Jeg prøver at være kreativ, men også holde styr på tingene. Jeg synes, det er fedt at arbejde sammen med andre og være en del af fælles projekter.
+        </p>
+      </div>
+    </section>
+    <section id="projects" class="projects-section fade-in">
+      <h1>Projekter</h1>
+      <div id="projects-container">
+        <button id="showProjectsBtn" class="buttons">
+          Vis projekter
+        </button>
+        <div>
+          <iframe
+            id="project1"
+            width="392"
+            height="620"
+            style="border: 0px"
+            src="https://studio.code.org/projects/applab/HER-prI8aBIzBeEQEPymMMWRAv7DKUPEgexI31c0gV0/embed"
+            hidden
+          ></iframe>
+        </div>
+        <div></div>
+          <iframe
+            id="project2"
+            width="392"
+            height="620"
+            style="border: 0px"
+            src="https://studio.code.org/projects/applab/EFPYwWPZqJH62PfE2d735p4SKaanw_Dw3VLfoX9J4Kk/embed"
+            hidden
+          ></iframe>
+        </div>
+        <button hidden id="hideProjectsBtn" class="buttons">
+          Skjul projekter
+        </button>
+      </div>
+    </section>
+    <section id="contact" class="contact-section fade-in">
+      <h1>Min oplevelse på Niels Brock</h1>
+      <iframe
+      width="560" 
+      height="315" 
+      src="https://www.youtube.com/embed/Quc066XZI4Y?si=TQxauYuzvJyBV4F3" 
+      title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+      class="yt-vid"
+      ></iframe>
+      <p id="contact-text">
+        At gå på UX Design i 2.P på Niels Brock Nørre Voldgade har været en spændende oplevelse, hvor jeg både har lært teoretiske metoder og fået mulighed for at arbejde praktisk med projekter. 
+        Jeg synes, at undervisningen kombinerer faglig viden og kreativitet. Miljøet på skolen er godt, og jeg sætter pris på det fællesskab vi har i klassen.
+      </p>
+    </section>
+  </body>
+</html>

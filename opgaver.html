@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Opgaver</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="opgaver-script.js" defer></script>
+  </head>
+  <body>
+    <header class="drop-down">
+      <nav class="navbar">
+        <div class="logo"><a href="index.html">Forside</a></div>
+        <a href="register.html">
+        <div id="register-container">
+         <div id="register-text">Register</div>
+         <div class="icon-container"><svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M240 192C240 147.8 275.8 112 320 112C364.2 112 400 147.8 400 192C400 236.2 364.2 272 320 272C275.8 272 240 236.2 240 192zM448 192C448 121.3 390.7 64 320 64C249.3 64 192 121.3 192 192C192 262.7 249.3 320 320 320C390.7 320 448 262.7 448 192zM144 544C144 473.3 201.3 416 272 416L368 416C438.7 416 496 473.3 496 544L496 552C496 565.3 506.7 576 520 576C533.3 576 544 565.3 544 552L544 544C544 446.8 465.2 368 368 368L272 368C174.8 368 96 446.8 96 544L96 552C96 565.3 106.7 576 120 576C133.3 576 144 565.3 144 552L144 544z"/></svg></div>
+        </div>
+        </a>
+      </nav>
+    </header>
+    <section id="opgave-1" class="fade-in">
+      <h2>Opgave 1:</h2>
+      <p>Skift tekst ved klik på knap:</p>
+      <p id="change-text">Ændre denne tekst:</p>
+      <button id="changeTextBtn" class="buttons">Ændre tekst</button>
+    </section>
+    <section id="opgave-2" class="fade-in">
+      <h2>Opgave 2:</h2>
+      <p>Skift baggrundsfarve</p>
+      <p id="bg-status">Mørk</p>
+      <button id="changeColorBtn" class="buttons">Skift baggrundsfarve</button>
+    </section>
+    <section id="opgave-3" class="fade-in">
+      <h2>Opgave 3:</h2>
+      <p>Vis/Skjul et element</p>
+      <img
+        id="toggleElement"
+        src="https://placehold.co/100x100"
+        alt="Placeholder Image"
+      />
+      <button id="toggleElementBtn" class="buttons">Vis element</button>
+    </section>
+    <section id="opgave-4" class="fade-in">
+      <h2>Opgave 4:</h2>
+      <p>Simpel tæller</p>
+      <label id="counter">0</label>
+      <div>
+        <button id="decreaseBtn" class="buttons">-</button>
+        <button id="resetBtn" class="buttons">Reset</button>
+        <button id="increaseBtn" class="buttons">+</button>
+      </div>
+    </section>
+    <section id="opgave-5" class="fade-in">
+      <h2>Opgave 5:</h2>
+      <p>Live tegnoptælling</p>
+      <textarea id="textArea" placeholder="Skriv noget her..."></textarea>
+      <p>Tegn: <span id="charCount">0</span></p>
+    </section>
+    <section id="opgave-6" class="fade-in">
+      <h2>Opgave 6:</h2>
+      <p>Vis tekst fra inputfelt</p>
+      <textarea id="inputTextArea" placeholder="Skriv noget her..."></textarea>
+      <p>Du skrev: <br><span id="displayedText"></span></p>
+      <button id="displayTextBtn" class="buttons">Vis tekst</button>
+    </section>
+  </body>
+</html>
